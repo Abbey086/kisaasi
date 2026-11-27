@@ -55,10 +55,20 @@
 
 <body class="min-h-screen bg-white text-slate-900 kcs-bg font-sans antialiased">
 
-  <!-- NAVBAR -->
+  <!-- ===== NAVBAR ===== -->
   <header id="navbar" class="fixed top-0 left-0 right-0 z-50 w-screen bg-white/95 backdrop-blur-sm shadow-sm transition-shadow">
-    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 lg:px-8">
+    <div class="mx-auto flex max-w-7xl items-center justify-between  px-4 py-2 lg:px-8">
+<style>
+  /* Desktop About dropdown */
+.about-dropdown:hover .about-dropdown-menu,
+.about-dropdown:focus-within .about-dropdown-menu {
+  display: block;
+}
 
+.about-dropdown-menu a {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+</style>
       <!-- Logo -->
       <a href="index.html" class="flex items-center gap-2">
         <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white overflow-hidden">
@@ -67,61 +77,138 @@
                class="h-full w-full object-contain p-1"
                onerror="this.closest('div').innerHTML='<span style=&quot;font-weight:900;color:#1F8A4C;font-size:12px&quot;>KCS</span>';" />
         </div>
-        <span class="font-extrabold leading-tight text-[var(--kcs-ink)]">
+        <span class=" font-extrabold text-kcs-ink leading-tight">
           Kisaasi College School
         </span>
       </a>
 
-      <!-- Desktop Nav -->
-      <nav class="hidden items-center gap-6 lg:flex">
-        <a href="index.html" class="text-sm font-medium text-[var(--kcs-ink)]/70 transition-colors hover:text-[var(--kcs-blue)]">
-          <i class="fa-solid fa-house mr-2"></i>Home
-        </a>
-        <a href="about.html" class="text-sm font-medium text-[var(--kcs-ink)]/70 transition-colors hover:text-[var(--kcs-blue)]">
-          <i class="fa-solid fa-circle-info mr-2"></i>About
-        </a>
-        <a href="gallery.html" class="text-sm font-semibold text-[var(--kcs-blue)]">
-          <i class="fa-regular fa-images mr-2"></i>Gallery
-        </a>
-        <a href="contact.html" class="text-sm font-medium text-[var(--kcs-ink)]/70 transition-colors hover:text-[var(--kcs-blue)]">
-          <i class="fa-solid fa-phone fa-fw mr-2"></i>Contact
-        </a>
-        <a href="academics.html" class="text-sm font-medium text-[var(--kcs-ink)]/70 transition-colors hover:text-[var(--kcs-blue)]">
-          <i class="fa-solid fa-graduation-cap mr-2"></i>Academics
-        </a>
-        <a href="admissions.html" class="rounded-full bg-[var(--kcs-green)] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:opacity-90">
-          <i class="fa-solid fa-paper-plane mr-2"></i>Apply Online
-        </a>
-      </nav>
+    <!-- Desktop Nav -->
+<nav class="hidden items-center gap-6 lg:flex">
 
-      <!-- Mobile Toggle -->
-      <button id="menuToggle" class="lg:hidden text-[var(--kcs-ink)]" aria-label="Toggle menu" aria-expanded="false">
-        <i id="menuOpen" class="fa-solid fa-bars text-xl"></i>
-        <i id="menuClose" class="fa-solid fa-xmark text-xl hidden"></i>
-      </button>
-    </div>
+  <a href="index.html"
+     class="text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue">
+    Home
+  </a>
 
-    <!-- Mobile Nav -->
-    <div id="mobileMenu" class="hidden border-t border-gray-200 bg-white px-4 pb-4 lg:hidden">
-      <a href="index.html" class="block py-3 text-sm font-medium text-[var(--kcs-ink)]/70 hover:text-[var(--kcs-blue)]" onclick="closeMobileMenu()">
-        <i class="fa-solid fa-house mr-2"></i>Home
+  <!-- About Dropdown -->
+  <div class="about-dropdown relative">
+    <button
+      type="button"
+      class="flex items-center gap-2 text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue"
+      aria-expanded="false"
+      aria-haspopup="true">
+      About
+      <span class="text-xs">▼</span>
+    </button>
+
+    <div class="about-dropdown-menu absolute left-0 top-full z-50 mt-2 hidden min-w-48 rounded-lg border border-gray-100 bg-white py-2 shadow-lg">
+      <a href="about.html"
+         class="block px-4 py-3 text-sm text-kcs-ink/70 hover:bg-gray-50 hover:text-kcs-blue">
+        About Us
       </a>
-      <a href="about.html" class="block py-3 text-sm font-medium text-[var(--kcs-ink)]/70 hover:text-[var(--kcs-blue)]" onclick="closeMobileMenu()">
-        <i class="fa-solid fa-circle-info mr-2"></i>About
-      </a>
-      <a href="academics.html" class="block py-3 text-sm font-medium text-[var(--kcs-ink)]/70 hover:text-[var(--kcs-blue)]" onclick="closeMobileMenu()">
-        <i class="fa-solid fa-graduation-cap mr-2"></i>Academics
-      </a>
-      <a href="gallery.html" class="block py-3 text-sm font-semibold text-[var(--kcs-blue)]" onclick="closeMobileMenu()">
-        <i class="fa-regular fa-images mr-2"></i>Gallery
-      </a>
-      <a href="contact.html" class="block py-3 text-sm font-medium text-[var(--kcs-ink)]/70 hover:text-[var(--kcs-blue)]" onclick="closeMobileMenu()">
-        <i class="fa-solid fa-phone fa-fw mr-2"></i>Contact
-      </a>
-      <a href="admissions.html" class="mt-2 block rounded-full bg-[var(--kcs-green)] px-6 py-2.5 text-center text-sm font-semibold text-white hover:opacity-90" onclick="closeMobileMenu()">
-        <i class="fa-solid fa-paper-plane mr-2"></i>Apply Online
+
+      <a href="fees-structure.html"
+         class="block px-4 py-3 text-sm text-kcs-ink/70 hover:bg-gray-50 hover:text-kcs-blue">
+        Fees Structure
       </a>
     </div>
+  </div>
+
+  <a href="gallery.html"
+     class="text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue">
+    Gallery
+  </a>
+
+  <a href="contact.html"
+     class="text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue">
+    Contact
+  </a>
+
+  <a href="academics.html"
+     class="text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue">
+    Academics
+  </a>
+
+  <a href="admissions.html"
+     class="rounded-full bg-kcs-blue px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:opacity-90">
+    Apply Online
+  </a>
+
+</nav>
+     <!-- Mobile Toggle -->
+<button
+  id="menuToggle"
+  class="lg:hidden text-sm font-semibold text-kcs-ink"
+  aria-label="Toggle menu"
+  aria-expanded="false"
+  aria-controls="mobileMenu">
+  Menu
+</button>
+</div>
+   <!-- Mobile Nav -->
+<div id="mobileMenu"
+     class="hidden border-t border-gray-200 bg-white px-4 pb-4 lg:hidden">
+
+  <a href="index.html"
+     class="block py-3 text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue"
+     onclick="closeMobileMenu()">
+    Home
+  </a>
+
+  <!-- Mobile About Dropdown -->
+  <div>
+    <button
+      id="mobileAboutToggle"
+      type="button"
+      class="flex w-full items-center justify-between py-3 text-left text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue"
+      aria-expanded="false"
+      aria-controls="mobileAboutMenu">
+      About
+      <span id="mobileAboutArrow" class="text-xs">▼</span>
+    </button>
+
+    <div id="mobileAboutMenu" class="hidden pl-4">
+
+      <a href="about.html"
+         class="block py-3 text-sm text-kcs-ink/70 hover:text-kcs-blue"
+         onclick="closeMobileMenu()">
+        About Us
+      </a>
+
+      <a href="fees-structure.html"
+         class="block py-3 text-sm text-kcs-ink/70 hover:text-kcs-blue"
+         onclick="closeMobileMenu()">
+        Fees Structure
+      </a>
+
+    </div>
+  </div>
+
+  <a href="academics.html"
+     class="block py-3 text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue"
+     onclick="closeMobileMenu()">
+    Academics
+  </a>
+
+  <a href="gallery.html"
+     class="block py-3 text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue"
+     onclick="closeMobileMenu()">
+    Gallery
+  </a>
+
+  <a href="contact.html"
+     class="block py-3 text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue"
+     onclick="closeMobileMenu()">
+    Contact
+  </a>
+
+  <a href="admissions.html"
+     class="mt-2 block rounded-full bg-kcs-blue px-6 py-2.5 text-center text-sm font-semibold text-white"
+     onclick="closeMobileMenu()">
+    Apply Online
+  </a>
+
+</div>
   </header>
 
   <!-- HERO -->
@@ -617,34 +704,46 @@
     // Footer year
     document.getElementById('yr').textContent = new Date().getFullYear();
 
-    // Mobile Menu (single source of truth)
-    (function () {
-      const menuToggle = document.getElementById('menuToggle');
-      const mobileMenu = document.getElementById('mobileMenu');
-      const menuOpen   = document.getElementById('menuOpen');
-      const menuClose  = document.getElementById('menuClose');
+    // ---- Mobile Menu ----
+const menuToggle = document.getElementById('menuToggle');
+const mobileMenu = document.getElementById('mobileMenu');
 
-      if (!menuToggle || !mobileMenu) return;
+const mobileAboutToggle = document.getElementById('mobileAboutToggle');
+const mobileAboutMenu = document.getElementById('mobileAboutMenu');
+const mobileAboutArrow = document.getElementById('mobileAboutArrow');
 
-      let menuIsOpen = false;
+let menuIsOpen = false;
 
-      function sync() {
-        mobileMenu.classList.toggle('hidden', !menuIsOpen);
-        if (menuOpen)  menuOpen.classList.toggle('hidden', menuIsOpen);
-        if (menuClose) menuClose.classList.toggle('hidden', !menuIsOpen);
-        menuToggle.setAttribute('aria-expanded', menuIsOpen ? 'true' : 'false');
-      }
+menuToggle.addEventListener('click', function() {
+  menuIsOpen = !menuIsOpen;
 
-      menuToggle.addEventListener('click', function() {
-        menuIsOpen = !menuIsOpen;
-        sync();
-      });
+  mobileMenu.classList.toggle('hidden', !menuIsOpen);
+  menuToggle.setAttribute('aria-expanded', menuIsOpen);
+  menuToggle.textContent = menuIsOpen ? 'Close' : 'Menu';
+});
 
-      window.closeMobileMenu = function () {
-        menuIsOpen = false;
-        sync();
-      };
-    })();
+mobileAboutToggle.addEventListener('click', function() {
+  const isExpanded =
+    mobileAboutToggle.getAttribute('aria-expanded') === 'true';
+
+  mobileAboutToggle.setAttribute('aria-expanded', !isExpanded);
+  mobileAboutMenu.classList.toggle('hidden', isExpanded);
+  mobileAboutArrow.textContent = isExpanded ? '▼' : '▲';
+});
+
+function closeMobileMenu() {
+  menuIsOpen = false;
+
+  mobileMenu.classList.add('hidden');
+  menuToggle.textContent = 'Menu';
+  menuToggle.setAttribute('aria-expanded', 'false');
+
+  mobileAboutMenu.classList.add('hidden');
+  mobileAboutToggle.setAttribute('aria-expanded', 'false');
+  mobileAboutArrow.textContent = '▼';
+}
+
+window.closeMobileMenu = closeMobileMenu;
 
     // Reveal on scroll
     (function () {
