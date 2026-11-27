@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1F8A4C" />
+  <title>Fees Structure 2027 • Kisaasi College School</title>
+  <meta name="description" content="2027 School Fees Structure, uniform inclusions, official payment channels, and student reporting requirements for Kisaasi College School." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+  <link rel="manifest" href="assets/favicon/site.webmanifest">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            kcs: {
+              yellow: '#FFFF8F',
+              green:  '#2B6CB0',
+              blue:   '#1F8A4C',
+              ink:    '#0f172a',
+            },
+            cream: { DEFAULT: '#F6F3EA', dark: '#EFE8D8' },
+            dark:  { DEFAULT: '#0f172a', card: '#141b2a' },
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background: #F6F3EA; color: #0f172a; }
+    .about-dropdown:hover .about-dropdown-menu,
+    .about-dropdown:focus-within .about-dropdown-menu {
+      display: block;
+    }
+    .about-dropdown-menu a {
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+  </style>
+</head>
+
+<body class="font-sans antialiased">
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 w-screen bg-white/95 backdrop-blur-sm shadow-sm transition-shadow">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 lg:px-8">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white overflow-hidden">
+          <img src="assets/images/logo.png"
+               alt="Kisaasi College School"
+               class="h-full w-full object-contain p-1"
+               onerror="this.closest('div').innerHTML='<span style=&quot;font-weight:900;color:#1F8A4C;font-size:12px&quot;>KCS</span>';" />
+        </div>
+        <span class="font-extrabold text-kcs-ink leading-tight">
+          Kisaasi College School
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden items-center gap-6 lg:flex">
+        <a href="index.html" class="text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue">
+          Home
+        </a>
+
+        <!-- About Dropdown -->
+        <div class="about-dropdown relative">
+          <button
+            type="button"
+            class="flex items-center gap-2 text-sm font-semibold text-kcs-blue transition-colors"
+            aria-expanded="false"
+            aria-haspopup="true">
+            About
+            <span class="text-xs">▼</span>
+          </button>
+
+          <div class="about-dropdown-menu absolute left-0 top-full z-50 hidden min-w-48 rounded-lg border border-gray-100 bg-white py-2 shadow-lg">
+            <a href="about.html" class="block px-4 py-3 text-sm text-kcs-ink/70 hover:bg-gray-50 hover:text-kcs-blue">
+              About Us
+            </a>
+            <a href="fees-structure.html" class="block bg-gray-50 px-4 py-3 text-sm font-semibold text-kcs-blue">
+              Fees Structure
+            </a>
+          </div>
+        </div>
+
+        <a href="gallery.html" class="text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue">
+          Gallery
+        </a>
+
+        <a href="contact.html" class="text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue">
+          Contact
+        </a>
+
+        <a href="academics.html" class="text-sm font-medium text-kcs-ink/70 transition-colors hover:text-kcs-blue">
+          Academics
+        </a>
+
+        <a href="admissions.html" class="rounded-full bg-kcs-blue px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:opacity-90">
+          Apply Online
+        </a>
+      </nav>
+
+      <!-- Mobile Toggle -->
+      <button
+        id="menuToggle"
+        class="lg:hidden text-sm font-semibold text-kcs-ink"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu">
+        Menu
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobileMenu" class="hidden border-t border-gray-200 bg-white px-4 pb-4 lg:hidden">
+      <a href="index.html" class="block py-3 text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue" onclick="closeMobileMenu()">
+        Home
+      </a>
+
+      <!-- Mobile About Dropdown -->
+      <div>
+        <button
+          id="mobileAboutToggle"
+          type="button"
+          class="flex w-full items-center justify-between py-3 text-left text-sm font-semibold text-kcs-blue"
+          aria-expanded="false"
+          aria-controls="mobileAboutMenu">
+          About
+          <span id="mobileAboutArrow" class="text-xs">▼</span>
+        </button>
+
+        <div id="mobileAboutMenu" class="hidden pl-4">
+          <a href="about.html" class="block py-3 text-sm text-kcs-ink/70 hover:text-kcs-blue" onclick="closeMobileMenu()">
+            About Us
+          </a>
+          <a href="fees-structure.html" class="block py-3 text-sm font-semibold text-kcs-blue" onclick="closeMobileMenu()">
+            Fees Structure
+          </a>
+        </div>
+      </div>
+
+      <a href="academics.html" class="block py-3 text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue" onclick="closeMobileMenu()">
+        Academics
+      </a>
+
+      <a href="gallery.html" class="block py-3 text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue" onclick="closeMobileMenu()">
+        Gallery
+      </a>
+
+      <a href="contact.html" class="block py-3 text-sm font-medium text-kcs-ink/70 hover:text-kcs-blue" onclick="closeMobileMenu()">
+        Contact
+      </a>
+
+      <a href="admissions.html" class="mt-2 block rounded-full bg-kcs-blue px-6 py-2.5 text-center text-sm font-semibold text-white" onclick="closeMobileMenu()">
+        Apply Online
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="relative overflow-hidden bg-dark pt-32 pb-20 text-white lg:pt-40 lg:pb-24">
+      <img src="assets/images/school.jpeg" alt="Kisaasi College School" class="absolute inset-0 h-full w-full object-cover opacity-25" onerror="this.style.display='none'" />
+      <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-dark/70"></div>
+
+      <div class="relative z-10 mx-auto max-w-7xl px-4 lg:px-8">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-kcs-yellow">
+              <i class="fa-solid fa-coins mr-2"></i>Admissions &amp; Finance • MOES Terms &amp; Conditions Apply
+            </p>
+            <h1 class="font-serif text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
+              Fees Structure 2027
+            </h1>
+            <p class="mt-4 max-w-2xl text-sm leading-relaxed text-white/80">
+              Clear breakdown of tuition, admission, and uniform packages for S.1, S.5, and continuing/new students for the 2027 academic year, alongside official payment channels and reporting requirements.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="assets/docs/Kisaasi_College_End_of_Term_III_2026_Two_Page_Circular.pdf"
+               download
+               target="_blank"
+               rel="noopener"
+               class="inline-flex items-center justify-center rounded-full bg-kcs-blue px-6 py-3.5 text-sm font-semibold text-white shadow-lg transition-all hover:opacity-95 hover:-translate-y-0.5">
+              <i class="fa-solid fa-file-arrow-down mr-2"></i>Download 2027 Circular
+            </a>
+            <a href="#payment-channels"
+               class="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white hover:text-kcs-ink">
+              <i class="fa-solid fa-building-columns mr-2"></i>Payment Channels
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute bottom-0 left-0 right-0">
+        <svg viewBox="0 0 1440 48" fill="none" class="w-full" preserveAspectRatio="none">
+          <path d="M0 48L1440 48L1440 0L0 48Z" fill="#F6F3EA"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===== FEES TABLES SECTION ===== -->
+    <section id="fees" class="py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+
+        <div class="text-center">
+          <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-kcs-blue">
+            <i class="fa-solid fa-layer-group mr-2"></i>2027 Schedule of Fees
+          </p>
+          <h2 class="font-serif text-3xl font-bold text-kcs-ink md:text-4xl">
+            Tuition &amp; Entry Packages
+          </h2>
+          <p class="mt-3 mx-auto max-w-2xl text-sm text-kcs-ink/70">
+            All amounts are quoted in Uganda Shillings (UGX). Select a category below or view both structures side by side.
+          </p>
+        </div>
+
+        <!-- Two Cards Grid -->
+        <div class="mt-12 grid gap-8 lg:grid-cols-2">
+
+          <!-- CARD 1: S.1 & S.5 STUDENTS 2027 -->
+          <div class="flex flex-col justify-between overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+            <div>
+              <div class="bg-kcs-blue px-6 py-5 text-white flex items-center justify-between">
+                <div>
+                  <span class="inline-block rounded-full bg-white/20 px-3 py-0.5 text-[11px] font-semibold uppercase tracking-wider">
+                    Entry Classes
+                  </span>
+                  <h3 class="mt-1 font-serif text-2xl font-bold">S.1 &amp; S.5 Students (2027)</h3>
+                </div>
+                <i class="fa-solid fa-user-graduate text-3xl text-white/30"></i>
+              </div>
+
+              <div class="p-6">
+                <div class="overflow-x-auto">
+                  <table class="w-full text-left border-collapse">
+                    <thead>
+                      <tr class="border-b-2 border-gray-200 text-xs font-bold uppercase tracking-wider text-kcs-ink/60">
+                        <th class="py-3 pr-4">Item</th>
+                        <th class="py-3 px-4 text-right">Day Students</th>
+                        <th class="py-3 pl-4 text-right">Boarding Students</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100 text-sm">
+                      <tr>
+                        <td class="py-3.5 pr-4 font-semibold text-kcs-ink">Tuition</td>
+                        <td class="py-3.5 px-4 text-right font-medium text-kcs-ink/80">490,000/=</td>
+                        <td class="py-3.5 pl-4 text-right font-medium text-kcs-ink/80">990,000/=</td>
+                      </tr>
+                      <tr>
+                        <td class="py-3.5 pr-4 font-semibold text-kcs-ink">Admission Fee</td>
+                        <td class="py-3.5 px-4 text-right font-medium text-kcs-ink/80">40,000/=</td>
+                        <td class="py-3.5 pl-4 text-right font-medium text-kcs-ink/80">40,000/=</td>
+                      </tr>
+                      <tr>
+                        <td class="py-3.5 pr-4 font-semibold text-kcs-ink">Uniform Package</td>
+                        <td class="py-3.5 px-4 text-right font-medium text-kcs-ink/80">335,000/=</td>
+                        <td class="py-3.5 pl-4 text-right font-medium text-kcs-ink/80">405,000/=</td>
+                      </tr>
+                      <tr class="bg-cream font-extrabold text-kcs-ink">
+                        <td class="py-4 pr-4 text-base">TOTAL</td>
+                        <td class="py-4 px-4 text-right text-base text-kcs-blue">865,000/=</td>
+                        <td class="py-4 pl-4 text-right text-base text-kcs-green">1,435,000/=</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- Specific Notes for S.1 & S.5 -->
+                <div class="mt-6 rounded-xl bg-cream/70 p-4 border border-gray-200/80">
+                  <p class="text-xs font-bold uppercase tracking-wider text-kcs-ink mb-2">
+                    <i class="fa-solid fa-circle-info mr-1.5 text-kcs-blue"></i>Specific Notes (S.1 &amp; S.5)
+                  </p>
+                  <ul class="space-y-1.5 text-xs text-kcs-ink/80">
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-blue mt-0.5"></i>
+                      <span><strong>PE Attire (S.1 only):</strong> 60,000/= (Compulsory)</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-blue mt-0.5"></i>
+                      <span><strong>Uniform Labeling (All Boarding):</strong> 30,000/= done at school</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-blue mt-0.5"></i>
+                      <span><strong>Ramadhan Fee (All Boarding):</strong> 95,000/= (Term One 2027 only)</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-blue mt-0.5"></i>
+                      <span><strong>Islamic Theology Fee:</strong> 200,000/= (Optional)</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="border-t border-gray-100 bg-gray-50 px-6 py-4 flex items-center justify-between">
+              <span class="text-xs text-kcs-ink/60">MOES Terms &amp; Conditions Apply</span>
+              <a href="admissions.html" class="text-xs font-bold text-kcs-blue hover:underline">
+                Apply for S.1 / S.5 <i class="fa-solid fa-arrow-right ml-1"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- CARD 2: NEW STUDENTS (OTHER CLASSES) 2027 -->
+          <div class="flex flex-col justify-between overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+            <div>
+              <div class="bg-kcs-green px-6 py-5 text-white flex items-center justify-between">
+                <div>
+                  <span class="inline-block rounded-full bg-white/20 px-3 py-0.5 text-[11px] font-semibold uppercase tracking-wider">
+                    Continuing &amp; Transfer Classes
+                  </span>
+                  <h3 class="mt-1 font-serif text-2xl font-bold">New Students (2027)</h3>
+                </div>
+                <i class="fa-solid fa-school text-3xl text-white/30"></i>
+              </div>
+
+              <div class="p-6">
+                <div class="overflow-x-auto">
+                  <table class="w-full text-left border-collapse">
+                    <thead>
+                      <tr class="border-b-2 border-gray-200 text-xs font-bold uppercase tracking-wider text-kcs-ink/60">
+                        <th class="py-3 pr-4">Item</th>
+                        <th class="py-3 px-4 text-right">Day Students</th>
+                        <th class="py-3 pl-4 text-right">Boarding Students</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100 text-sm">
+                      <tr>
+                        <td class="py-3.5 pr-4 font-semibold text-kcs-ink">Tuition</td>
+                        <td class="py-3.5 px-4 text-right font-medium text-kcs-ink/80">650,000/=</td>
+                        <td class="py-3.5 pl-4 text-right font-medium text-kcs-ink/80">1,150,000/=</td>
+                      </tr>
+                      <tr>
+                        <td class="py-3.5 pr-4 font-semibold text-kcs-ink">Admission Fee</td>
+                        <td class="py-3.5 px-4 text-right font-medium text-kcs-ink/80">40,000/=</td>
+                        <td class="py-3.5 pl-4 text-right font-medium text-kcs-ink/80">40,000/=</td>
+                      </tr>
+                      <tr>
+                        <td class="py-3.5 pr-4 font-semibold text-kcs-ink">Uniform Package</td>
+                        <td class="py-3.5 px-4 text-right font-medium text-kcs-ink/80">335,000/=</td>
+                        <td class="py-3.5 pl-4 text-right font-medium text-kcs-ink/80">405,000/=</td>
+                      </tr>
+                      <tr class="bg-cream font-extrabold text-kcs-ink">
+                        <td class="py-4 pr-4 text-base">TOTAL</td>
+                        <td class="py-4 px-4 text-right text-base text-kcs-blue">1,025,000/=</td>
+                        <td class="py-4 pl-4 text-right text-base text-kcs-green">1,595,000/=</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- Specific Notes for New Students -->
+                <div class="mt-6 rounded-xl bg-cream/70 p-4 border border-gray-200/80">
+                  <p class="text-xs font-bold uppercase tracking-wider text-kcs-ink mb-2">
+                    <i class="fa-solid fa-circle-info mr-1.5 text-kcs-green"></i>Specific Notes (New Students)
+                  </p>
+                  <ul class="space-y-1.5 text-xs text-kcs-ink/80">
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-green mt-0.5"></i>
+                      <span><strong>UNEB Registration (S.4 &amp; S.6 Candidates):</strong> 250,000/=</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-green mt-0.5"></i>
+                      <span><strong>Physical Education (PE) Attire:</strong> 60,000/=</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-green mt-0.5"></i>
+                      <span><strong>Uniform Labeling (All Boarding):</strong> 30,000/= done at school</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-green mt-0.5"></i>
+                      <span><strong>Ramadhan Fee (All Boarding):</strong> 95,000/= (Term One 2027 only)</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i class="fa-solid fa-check text-kcs-green mt-0.5"></i>
+                      <span><strong>Islamic Theology Fee:</strong> 200,000/= (Optional)</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="border-t border-gray-100 bg-gray-50 px-6 py-4 flex items-center justify-between">
+              <span class="text-xs text-kcs-ink/60">MOES Terms &amp; Conditions Apply</span>
+              <a href="admissions.html" class="text-xs font-bold text-kcs-green hover:underline">
+                Apply Online <i class="fa-solid fa-arrow-right ml-1"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- UNIFORM PACKAGE BREAKDOWN -->
+        <div class="mt-10 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm lg:p-8">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between border-b border-gray-100 pb-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-kcs-ink">
+                <i class="fa-solid fa-shirt mr-2 text-kcs-blue"></i>What's Included in the Uniform Package?
+              </h3>
+              <p class="text-xs text-kcs-ink/60 mt-1">
+                Day Package: <strong>335,000/=</strong> &bull; Boarding Package: <strong>405,000/=</strong> (includes after-class wear)
+              </p>
+            </div>
+            <span class="inline-flex items-center rounded-full bg-kcs-yellow/60 px-3.5 py-1 text-xs font-bold text-kcs-ink">
+              Provided at School
+            </span>
+          </div>
+
+          <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="flex items-center gap-3 rounded-xl bg-cream p-3.5 text-xs font-medium text-kcs-ink">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-kcs-blue/10 text-kcs-blue font-bold">02</span>
+              <span>Pairs of School Uniform</span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-cream p-3.5 text-xs font-medium text-kcs-ink">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-kcs-blue/10 text-kcs-blue font-bold">01</span>
+              <span>House T-Shirt</span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-cream p-3.5 text-xs font-medium text-kcs-ink">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-kcs-green/10 text-kcs-green font-bold">01</span>
+              <span>Pair of After-Class Wear <em class="text-kcs-ink/60">(Boarding only)</em></span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-cream p-3.5 text-xs font-medium text-kcs-ink">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-kcs-blue/10 text-kcs-blue font-bold">02</span>
+              <span>Islamic Veils <em class="text-kcs-ink/60">(For girls)</em></span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-cream p-3.5 text-xs font-medium text-kcs-ink">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-kcs-blue/10 text-kcs-blue font-bold">01</span>
+              <span>School Sweater</span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-cream p-3.5 text-xs font-medium text-kcs-ink">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-kcs-blue/10 text-kcs-blue font-bold">01</span>
+              <span>School Tie</span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-cream p-3.5 text-xs font-medium text-kcs-ink sm:col-span-2 lg:col-span-2">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-kcs-blue/10 text-kcs-blue font-bold">02</span>
+              <span>Pairs of Stockings</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== OFFICIAL PAYMENT CHANNELS ===== -->
+    <section id="payment-channels" class="bg-white py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+
+        <div class="text-center">
+          <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-kcs-blue">
+            <i class="fa-solid fa-shield-halved mr-2"></i>Safe &amp; Verified Transactions
+          </p>
+          <h2 class="font-serif text-3xl font-bold text-kcs-ink md:text-4xl">
+            Official Payment Channels
+          </h2>
+          <p class="mt-3 mx-auto max-w-2xl text-sm text-kcs-ink/70">
+            Use only the authorized payment methods below when paying school fees.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <!-- School Pay -->
+          <div class="rounded-2xl border border-gray-200 bg-cream p-7 shadow-sm">
+            <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-kcs-blue text-white">
+              <i class="fa-solid fa-mobile-screen-button text-xl"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-kcs-ink">School Pay (Mobile Money)</h3>
+            <p class="mt-2 text-xs leading-relaxed text-kcs-ink/70">
+              Dial the USSD code on your phone and enter the <strong>Student's ID Number</strong>:
+            </p>
+            <div class="mt-4 space-y-2 text-xs">
+              <div class="rounded-lg bg-white px-3.5 py-2.5 border border-gray-200 font-semibold text-kcs-ink">
+                <span class="text-amber-600 font-extrabold">MTN:</span> *165*4*3*2*1#
+              </div>
+              <div class="rounded-lg bg-white px-3.5 py-2.5 border border-gray-200 font-semibold text-kcs-ink">
+                <span class="text-red-600 font-extrabold">Airtel:</span> *185*6*2*1#
+              </div>
+            </div>
+          </div>
+
+          <!-- Bank Accounts -->
+          <div class="rounded-2xl border border-gray-200 bg-cream p-7 shadow-sm">
+            <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-kcs-green text-white">
+              <i class="fa-solid fa-building-columns text-xl"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-kcs-ink">Official Bank Accounts</h3>
+            <p class="mt-2 text-xs leading-relaxed text-kcs-ink/70">
+              Deposit directly into either of the school's official bank accounts:
+            </p>
+            <div class="mt-4 space-y-2 text-xs">
+              <div class="rounded-lg bg-white px-3.5 py-2.5 border border-gray-200 font-semibold text-kcs-ink">
+                <span class="text-kcs-blue font-extrabold">SALAAM BANK:</span> 1414000294
+              </div>
+              <div class="rounded-lg bg-white px-3.5 py-2.5 border border-gray-200 font-semibold text-kcs-ink">
+                <span class="text-kcs-green font-extrabold">PEARL / POST BANK:</span> 1630506000172
+              </div>
+            </div>
+          </div>
+
+          <!-- Visa Machine at School -->
+          <div class="rounded-2xl border border-gray-200 bg-cream p-7 shadow-sm">
+            <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-kcs-ink text-kcs-yellow">
+              <i class="fa-solid fa-credit-card text-xl"></i>
+            </div>
+            <h3 class="text-base font-extrabold text-kcs-ink">VISA Machine at School</h3>
+            <p class="mt-2 text-xs leading-relaxed text-kcs-ink/70">
+              Swipe your card at the school bursar's office using the official POS terminal.
+            </p>
+            <div class="mt-4 rounded-lg bg-white px-3.5 py-3 border border-gray-200 text-xs text-kcs-ink/80">
+              <i class="fa-solid fa-receipt mr-1.5 text-kcs-blue"></i>
+              <strong>Important:</strong> Always ensure you receive an official <strong>system receipt</strong> after payment.
+            </div>
+          </div>
+        </div>
+
+        <!-- Warning Banner -->
+        <div class="mt-8 rounded-2xl border-l-4 border-amber-500 bg-amber-50 p-5 text-xs text-amber-950 flex items-start gap-3">
+          <i class="fa-solid fa-triangle-exclamation text-amber-600 text-lg mt-0.5"></i>
+          <div>
+            <p class="font-bold uppercase tracking-wide">Important Payment Notice</p>
+            <p class="mt-1 leading-relaxed">
+              Kisaasi College School will <strong>not be liable</strong> for any payments made outside the official payment channels listed above.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== STUDENT REPORTING REQUIREMENTS ===== -->
+    <section id="requirements" class="py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 lg:px-8">
+
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-kcs-blue">
+              <i class="fa-solid fa-clipboard-check mr-2"></i>Reporting Checklist
+            </p>
+            <h2 class="font-serif text-3xl font-bold text-kcs-ink md:text-4xl">
+              What a Student Must Bring
+            </h2>
+            <p class="mt-2 max-w-2xl text-sm text-kcs-ink/70">
+              Required documents, stationery, and personal/hygiene items categorized by section and class.
+            </p>
+          </div>
+
+          <a href="assets/docs/Kisaasi_College_End_of_Term_III_2026_Two_Page_Circular.pdf"
+             download
+             target="_blank"
+             rel="noopener"
+             class="inline-flex items-center self-start rounded-full bg-kcs-green px-6 py-3 text-xs font-semibold text-white shadow-sm hover:opacity-90">
+            <i class="fa-solid fa-file-pdf mr-2"></i>Download 2027 Circular (PDF)
+          </a>
+        </div>
+
+        <div class="mt-10 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-kcs-ink text-white text-xs font-bold uppercase tracking-wider">
+                  <th class="py-4 px-5 w-14">No.</th>
+                  <th class="py-4 px-5 w-32">Section</th>
+                  <th class="py-4 px-5 w-48">Class</th>
+                  <th class="py-4 px-5">Required Items</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200 text-sm">
+                <tr class="hover:bg-cream/40">
+                  <td class="py-4 px-5 font-bold text-kcs-ink/60">1.</td>
+                  <td class="py-4 px-5"><span class="rounded-full bg-kcs-blue/10 px-3 py-1 text-xs font-bold text-kcs-blue">All</span></td>
+                  <td class="py-4 px-5 font-semibold text-kcs-ink">S.1 – S.6</td>
+                  <td class="py-4 px-5 text-kcs-ink/80">Photocopy of previous school report / pass slip / recommendation letter &amp; Parent's National ID.</td>
+                </tr>
+                <tr class="hover:bg-cream/40">
+                  <td class="py-4 px-5 font-bold text-kcs-ink/60">2.</td>
+                  <td class="py-4 px-5"><span class="rounded-full bg-kcs-blue/10 px-3 py-1 text-xs font-bold text-kcs-blue">All</span></td>
+                  <td class="py-4 px-5 font-semibold text-kcs-ink">S.1, S.2 &amp; S.3</td>
+                  <td class="py-4 px-5 text-kcs-ink/80">1 Ream of Printing Papers (Double A or Dolphin original — 500 sheets).</td>
+                </tr>
+                <tr class="hover:bg-cream/40">
+                  <td class="py-4 px-5 font-bold text-kcs-ink/60">3.</td>
+                  <td class="py-4 px-5"><span class="rounded-full bg-kcs-blue/10 px-3 py-1 text-xs font-bold text-kcs-blue">All</span></td>
+                  <td class="py-4 px-5 font-semibold text-kcs-ink">S.4, S.5 &amp; S.6 (Arts)</td>
+                  <td class="py-4 px-5 text-kcs-ink/80">Ruled Papers (500 sheets).</td>
+                </tr>
+                <tr class="hover:bg-cream/40">
+                  <td class="py-4 px-5 font-bold text-kcs-ink/60">4.</td>
+                  <td class="py-4 px-5"><span class="rounded-full bg-kcs-blue/10 px-3 py-1 text-xs font-bold text-kcs-blue">All</span></td>
+                  <td class="py-4 px-5 font-semibold text-kcs-ink">S.5 &amp; S.6 (Sciences)</td>
+                  <td class="py-4 px-5 text-kcs-ink/80">Graph Papers.</td>
+                </tr>
+                <tr class="hover:bg-cream/40">
+                  <td class="py-4 px-5 font-bold text-kcs-ink/60">5.</td>
+                  <td class="py-4 px-5"><span class="rounded-full bg-kcs-blue/10 px-3 py-1 text-xs font-bold text-kcs-blue">All</span></td>
+                  <td class="py-4 px-5 font-semibold text-kcs-ink">S.1 – S.6</td>
+                  <td class="py-4 px-5 text-kcs-ink/80">03 Spring Files &amp; Quran (for Muslims) / Bible (for Christians).</td>
+                </tr>
+                <tr class="hover:bg-cream/40">
+                  <td class="py-4 px-5 font-bold text-kcs-ink/60">6.</td>
+                  <td class="py-4 px-5"><span class="rounded-full bg-kcs-green/10 px-3 py-1 text-xs font-bold text-kcs-green">Boarding</span></td>
+                  <td class="py-4 px-5 font-semibold text-kcs-ink">All Girls</td>
+                  <td class="py-4 px-5 text-kcs-ink/80">Dettol liquid (500ml), Jik (big bottle), Rug, Black Caribbean Skirt &amp; 03 big rolls of Toilet Paper.</td>
+                </tr>
+                <tr class="hover:bg-cream/40">
+                  <td class="py-4 px-5 font-bold text-kcs-ink/60">7.</td>
+                  <td class="py-4 px-5"><span class="rounded-full bg-kcs-green/10 px-3 py-1 text-xs font-bold text-kcs-green">Boarding</span></td>
+                  <td class="py-4 px-5 font-semibold text-kcs-ink">All Boys</td>
+                  <td class="py-4 px-5 text-kcs-ink/80">Scrubbing brush, Squeezer, Jik (big bottle), Black school shoes, Decent black trouser &amp; 03 big rolls of Toilet Paper.</td>
+                </tr>
+                <tr class="hover:bg-cream/40">
+                  <td class="py-4 px-5 font-bold text-kcs-ink/60">8.</td>
+                  <td class="py-4 px-5"><span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">Day</span></td>
+                  <td class="py-4 px-5 font-semibold text-kcs-ink">All Day Students</td>
+                  <td class="py-4 px-5 text-kcs-ink/80">Dettol liquid (500ml), Jik (big bottle), 03 big-sized hard brooms &amp; 03 big rolls of Toilet Paper (Camel or Euro Silk).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="relative overflow-hidden py-20 lg:py-24">
+      <div class="absolute inset-0 bg-dark"></div>
+      <div class="relative z-10 mx-auto max-w-7xl px-4 text-center lg:px-8">
+        <p class="text-xs font-semibold uppercase tracking-widest text-kcs-yellow">
+          <i class="fa-solid fa-quote-left mr-2"></i>As We Labour for the Future
+        </p>
+        <h2 class="mt-2 font-serif text-3xl font-bold text-white md:text-4xl">
+          Ready to Enroll or Have Questions About Fees?
+        </h2>
+        <p class="mx-auto mt-3 max-w-xl text-sm text-white/70">
+          Download the full 2027 circular, submit an online application, or speak directly with our admissions and bursar desk.
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="assets/docs/Kisaasi_College_End_of_Term_III_2026_Two_Page_Circular.pdf"
+             download
+             target="_blank"
+             rel="noopener"
+             class="rounded-full bg-kcs-yellow px-7 py-3 text-sm font-bold text-kcs-ink transition-opacity hover:opacity-90">
+            <i class="fa-solid fa-download mr-2"></i>Download 2027 Circular
+          </a>
+          <a href="admissions.html"
+             class="rounded-full bg-kcs-blue px-7 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90">
+            <i class="fa-solid fa-paper-plane mr-2"></i>Apply Online
+          </a>
+          <a href="contact.html"
+             class="rounded-full border-2 border-white/30 px-7 py-3 text-sm font-semibold text-white transition-colors hover:border-white hover:bg-white/10">
+            <i class="fa-solid fa-phone mr-2"></i>Contact Bursar / Admissions
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="contact" class="bg-[#0f172a] text-white border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 py-16 lg:px-8">
+      <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div>
+          <div class="flex items-center gap-2">
+            <div class="flex h-10 w-10 items-center justify-center rounded-full border-2 border-kcs-blue bg-white overflow-hidden">
+              <img src="assets/images/logo.png" alt="KCS" class="h-full w-full object-contain p-1"
+                   onerror="this.closest('div').innerHTML='<span style=&quot;font-weight:900;color:#1F8A4C;font-size:12px&quot;>KCS</span>';" />
+            </div>
+            <span class="text-sm font-extrabold leading-tight text-white">Kisaasi<br/>College School</span>
+          </div>
+          <p class="mt-4 text-xs leading-relaxed text-white/60">
+            A private mixed day &amp; boarding secondary school established in 1995. Islamic-based and welcoming to all religions.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="mb-4 text-sm font-bold text-white"><i class="fa-solid fa-link mr-2 text-kcs-yellow"></i>Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-house mr-2"></i>Home</a></li>
+            <li><a href="about.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-circle-info mr-2"></i>About Us</a></li>
+            <li><a href="fees-structure.html" class="text-xs text-kcs-yellow transition-colors"><i class="fa-solid fa-coins mr-2"></i>Fees Structure</a></li>
+            <li><a href="academics.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-graduation-cap mr-2"></i>Academics</a></li>
+            <li><a href="gallery.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-images mr-2"></i>Gallery</a></li>
+            <li><a href="admissions.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-file-signature mr-2"></i>Admissions</a></li>
+            <li><a href="contact.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-phone mr-2"></i>Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-4 text-sm font-bold text-white"><i class="fa-solid fa-location-dot mr-2 text-kcs-yellow"></i>Address</h3>
+          <p class="text-xs text-white/60">P.O. Box 5167, Kampala-Uganda</p>
+          <p class="mt-2 text-xs text-white/60"><i class="fa-brands fa-facebook mr-2"></i>Facebook: <a class="hover:text-white underline underline-offset-4 font-semibold"
+             href="https://www.facebook.com/p/Kisaasi-College-School-61566858642165/"
+             target="_blank"
+             rel="noopener">
+            Kisaasi College School
+          </a></p>
+          <p class="mt-1 text-xs text-white/60"><i class="fa-brands fa-tiktok mr-2"></i>TikTok: <a class="hover:text-white underline underline-offset-4 font-semibold"
+             href="https://www.tiktok.com/@kisaasicollegeschool"
+             target="_blank"
+             rel="noopener">
+            @kisaasicollegeschool
+          </a></p>
+        </div>
+
+        <div>
+          <h3 class="mb-4 text-sm font-bold text-white"><i class="fa-solid fa-phone mr-2 text-kcs-yellow"></i>Contact</h3>
+          <ul class="space-y-2 text-xs text-white/60">
+            <li><i class="fa-solid fa-phone fa-fw mr-2 text-kcs-yellow"></i> <a class="underline underline-offset-4 hover:text-white" href="tel:+256703704281">0703 704 281</a></li>
+            <li><i class="fa-solid fa-phone fa-fw mr-2 text-kcs-yellow"></i> <a class="underline underline-offset-4 hover:text-white" href="tel:+256392001705">0392 001 705</a></li>
+            <li><i class="fa-solid fa-phone fa-fw mr-2 text-kcs-yellow"></i> <a class="underline underline-offset-4 hover:text-white" href="tel:+256788420335">0788 420 335</a></li>
+            <li class="pt-2">
+              <i class="fa-solid fa-envelope mr-2"></i>
+              <a class="underline underline-offset-4 hover:text-white" href="mailto:kisaasicollege.sch@gmail.com">kisaasicollege.sch@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-white/40 sm:flex-row lg:px-8">
+        <p>&copy; <span id="yr"></span> Kisaasi College School. All rights reserved.</p>
+        <div class="flex gap-4">
+          <a href="https://amandatechnologies.com/" class="hover:text-white/70 text-white underline">Developed by Amanda Technologies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileAboutToggle = document.getElementById('mobileAboutToggle');
+    const mobileAboutMenu = document.getElementById('mobileAboutMenu');
+    const mobileAboutArrow = document.getElementById('mobileAboutArrow');
+
+    let menuIsOpen = false;
+
+    menuToggle.addEventListener('click', function() {
+      menuIsOpen = !menuIsOpen;
+      mobileMenu.classList.toggle('hidden', !menuIsOpen);
+      menuToggle.setAttribute('aria-expanded', menuIsOpen);
+      menuToggle.textContent = menuIsOpen ? 'Close' : 'Menu';
+    });
+
+    mobileAboutToggle.addEventListener('click', function() {
+      const isExpanded = mobileAboutToggle.getAttribute('aria-expanded') === 'true';
+      mobileAboutToggle.setAttribute('aria-expanded', !isExpanded);
+      mobileAboutMenu.classList.toggle('hidden', isExpanded);
+      mobileAboutArrow.textContent = isExpanded ? '▼' : '▲';
+    });
+
+    function closeMobileMenu() {
+      menuIsOpen = false;
+      mobileMenu.classList.add('hidden');
+      menuToggle.textContent = 'Menu';
+      menuToggle.setAttribute('aria-expanded', 'false');
+      mobileAboutMenu.classList.add('hidden');
+      mobileAboutToggle.setAttribute('aria-expanded', 'false');
+      mobileAboutArrow.textContent = '▼';
+    }
+
+    window.closeMobileMenu = closeMobileMenu;
+  </script>
+
+</body>
+</html>

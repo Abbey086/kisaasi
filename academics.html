@@ -106,7 +106,7 @@
       <span class="text-xs">▼</span>
     </button>
 
-    <div class="about-dropdown-menu absolute left-0 top-full z-50 mt-2 hidden min-w-48 rounded-lg border border-gray-100 bg-white py-2 shadow-lg">
+    <div class="about-dropdown-menu absolute left-0 top-full z-50 hidden min-w-48 rounded-lg border border-gray-100 bg-white py-2 shadow-lg">
       <a href="about.html"
          class="block px-4 py-3 text-sm text-kcs-ink/70 hover:bg-gray-50 hover:text-kcs-blue">
         About Us
@@ -209,7 +209,7 @@
 
   <a href="admissions.html"
      class="mt-2 block rounded-full bg-kcs-blue px-6 py-2.5 text-center text-sm font-semibold text-white"
-     onclick="closeMobileMenu()">
+     onclick="closeMobileMenu()" style='background: #1f8a4c'>
     Apply Online
   </a>
 
@@ -458,134 +458,8 @@
         </div>
       </div>
     </div>
-<!-- FEES STRUCTURE / REQUIREMENTS -->
-<section id="fees" class="mx-auto max-w-7xl px-4 py-12">
-  <div class="flex items-end justify-between gap-6 flex-wrap">
-    <div>
-      <h2 class="text-2xl font-extrabold font-serif">
-        <i class="fa-solid fa-receipt text-[var(--kcs-blue)] mr-2"></i>
-        Kisaasi College school Fees Structure & Requirements (2026)
-      </h2>
-      <p class="mt-2 text-slate-700 max-w-3xl">
-        View the official school requirements list and fees structure below. You can also download it as a PDF.
-      </p>
-    </div>
 
-    <div class="flex flex-wrap gap-2">
-      <a href="assets/docs/fees-structure-2026-enhanced.pdf"
-         download
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[var(--kcs-green)] text-white font-semibold hover:opacity-90">
-        <i class="fa-solid fa-download"></i> Download PDF
-      </a>
 
-      <a href="assets/images/fees-structure-2026.png"
-         download
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 bg-white font-semibold hover:bg-slate-50">
-        <i class="fa-regular fa-image"></i> Download Image
-      </a>
-
-      <a href="assets/docs/fees-structure-2026-enhanced.pdf"
-         target="_blank" rel="noopener"
-         class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 bg-white font-semibold hover:bg-slate-50">
-        <i class="fa-solid fa-up-right-from-square text-[var(--kcs-blue)]"></i> Open PDF
-      </a>
-    </div>
-  </div>
-
-  <!-- Read-only preview card -->
-  <div class="mt-6 rounded-3xl border border-slate-200 bg-white overflow-hidden shadow-sm reveal">
-    <div class="p-4 border-b border-slate-200 flex items-center justify-between gap-3 flex-wrap">
-      <div class="text-sm text-slate-600">
-        <i class="fa-regular fa-eye mr-1 text-[var(--kcs-blue)]"></i>
-        Read-only preview (tap to zoom)
-      </div>
-      <div class="text-xs text-slate-500">
-        If the preview doesn’t display on some phones, use “Open PDF”.
-      </div>
-    </div>
-
-    <!-- Option A: Image preview (fast + always works) -->
-    <button type="button"
-            class="block w-full bg-slate-50"
-            onclick="openFeesModal()"
-            aria-label="Open fees structure preview">
-      <img
-        src="assets/images/fees-structure-2026.png"
-        alt="Kisaasi College School Fees Structure and Requirements 2026"
-        class="w-full mx-auto md:w-1/2 h-auto object-contain"
-        loading="lazy"
-      />
-    </button>
-
-    <!-- Option B: PDF embed (optional) -->
-    <!--
-    <div class="bg-slate-50">
-      <object data="assets/docs/fees-structure-2026.pdf" type="application/pdf" class="w-full h-[820px]">
-        <div class="p-6 text-slate-700">
-          PDF preview not supported on this device.
-          <a class="underline text-[var(--kcs-blue)]" href="assets/docs/fees-structure-2026.pdf" target="_blank" rel="noopener">
-            Open the PDF
-          </a>.
-        </div>
-      </object>
-    </div>
-    -->
-  </div>
-</section>
-
-<!-- FEES MODAL (zoom view) -->
-<div id="feesModal" class="fixed inset-0 hidden items-center justify-center z-[70]">
-  <div class="absolute inset-0 bg-black/60" onclick="closeFeesModal()"></div>
-
-  <div class="relative w-[95%] max-w-5xl rounded-3xl bg-white border border-slate-200 shadow-xl overflow-hidden">
-    <div class="p-4 border-b border-slate-200 flex items-center justify-between">
-      <div>
-        <div class="font-extrabold">Fees Structure & Requirements (2026)</div>
-        <div class="text-sm text-slate-500">KISAASI COLLEGE SCHOOL</div>
-      </div>
-
-      <div class="flex gap-2">
-        <a href="assets/docs/fees-structure-2026.pdf" target="_blank" rel="noopener"
-           class="px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-sm font-semibold">
-          <i class="fa-solid fa-file-pdf text-[var(--kcs-blue)] mr-1"></i> Open PDF
-        </a>
-        <button type="button"
-                class="px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-50"
-                onclick="closeFeesModal()"
-                aria-label="Close">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-      </div>
-    </div>
-
-    <div class="max-h-[80vh] overflow-auto bg-slate-50">
-      <img
-        src="assets/images/fees-structure-2026.png"
-        alt="Fees Structure 2026"
-        class="w-full h-auto object-contain"
-      />
-    </div>
-  </div>
-</div>
-
-<script>
-  function openFeesModal() {
-    const m = document.getElementById('feesModal');
-    m.classList.remove('hidden');
-    m.classList.add('flex');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeFeesModal() {
-    const m = document.getElementById('feesModal');
-    m.classList.add('hidden');
-    m.classList.remove('flex');
-    document.body.style.overflow = '';
-  }
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeFeesModal();
-  });
-</script>
 
     <!-- Culture cards -->
     <div class="mt-6 grid lg:grid-cols-3 gap-4">
@@ -818,7 +692,7 @@
           <h3 class="mb-4 text-sm font-bold text-white"><i class="fa-solid fa-link mr-2 text-kcs-yellow"></i>Quick Links</h3>
           <ul class="space-y-2">
             <li><a href="index.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-house mr-2"></i>Home</a></li>
-            <li><a href="about.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-circle-info mr-2"></i>About Us</a></li>
+            <li><a href="about.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-circle-info mr-2"></i>About Us</a></li><li><a href="fees-structure.html" class="text-xs text-kcs-yellow transition-colors"><i class="fa-solid fa-coins mr-2"></i>Fees Structure</a></li>
             <li><a href="academics.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-graduation-cap mr-2"></i>Academics</a></li>
             <li><a href="gallery.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-graduation-cap mr-2"></i>Gallery</a></li>
             <li><a href="admissions.html" class="text-xs text-white/60 transition-colors hover:text-kcs-yellow"><i class="fa-solid fa-file-signature mr-2"></i>Admissions</a></li>
@@ -861,7 +735,7 @@
       <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-white/40 sm:flex-row lg:px-8">
         <p>&copy; <span id="yr"></span> Kisaasi College School. All rights reserved.</p>
         <div class="flex gap-4">
-          <a href="tel: 256753943599" class="hover:text-white/70 text-white underline">Developed by Amanda Technologies</a>
+          <a href="https://amandatechnologies.com/" class="hover:text-white/70 text-white underline">Developed by Amanda Technologies</a>
         </div>
       </div>
     </div>
